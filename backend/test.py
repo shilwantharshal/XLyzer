@@ -2,7 +2,7 @@ import requests
 import os
 
 # Replace with your actual API key or load from environment
-API_KEY = os.getenv("GEMINI_API_KEY", "your_actual_api_key")
+API_KEY = os.getenv.AIzaSyALjbVbWMNZv8UZc3LrA4O9OqiNHu44jc4
 
 def list_gemini_models():
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
