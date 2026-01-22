@@ -58,7 +58,7 @@ A step by step series of examples that tell you how to get a development env run
 1. Clone the repository.
 
 ```
-git clone https://github.com/Zephyrus2822/XLyzer.git
+git clone https://github.com/shilwantharshal/XLyzer.git
 ```
 
 2. Now follow either npm route or Docker route. <br>
@@ -92,4 +92,4 @@ docker compose up --build
 
 ## ✍️ Authors <a name = "authors"></a>
 
-- [@RudranilChowdhury](https://github.com/Zephyrus2822)
+- [@HarshalShilwant](https://github.com/shilwantharshal)
